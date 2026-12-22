@@ -1,3 +1,11 @@
 spring:
   application:
     name: contacts-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/contacts}
+    username: ${DB_USERNAME:contacts}
+    password: ${DB_PASSWORD:contacts}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
